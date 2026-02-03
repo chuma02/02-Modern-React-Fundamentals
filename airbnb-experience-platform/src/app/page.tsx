@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <main className="bg-gradient-to-br from-white via-gray-50 to-white min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-rose-50 to-orange-50 border-b border-gray-200 py-12">
+      <section className="bg-gradient-to-r from-green-50 to-green-100 border-b border-gray-200 py-12">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-4">
             Explore Unique Experiences
