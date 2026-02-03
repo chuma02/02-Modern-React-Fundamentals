@@ -79,7 +79,7 @@ export default function BookingHistory() {
 
   return (
     <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
-      <h2 className="text-2xl font-bold text-gray-900 mb-6">Booking History</h2>
+      <h2 className="text-2xl font-bold text-gray-900 mb-6">My Bookings</h2>
 
       {bookings.length === 0 ? (
         <div className="text-center py-12">

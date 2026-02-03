@@ -55,7 +55,7 @@ const PropertyCard = React.memo(function PropertyCard({
         {/* Content Container */}
         <div className="p-4">
           {/* Title */}
-          <h3 className="font-semibold text-gray-900 text-lg line-clamp-2 group-hover:text-rose-500 transition-colors">
+          <h3 className="font-semibold text-gray-900 text-lg line-clamp-2 group-hover:text-green-500 transition-colors">
             {title}
           </h3>
 

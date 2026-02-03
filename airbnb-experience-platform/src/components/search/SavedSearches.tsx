@@ -23,7 +23,7 @@ export default function SavedSearches() {
             <div className="text-4xl mb-3 group-hover:scale-110 transition-transform">
               {search.icon}
             </div>
-            <p className="font-semibold text-gray-900 group-hover:text-rose-500 transition-colors">
+            <p className="font-semibold text-gray-900 group-hover:text-green-500 transition-colors">
               {search.name}
             </p>
           </button>

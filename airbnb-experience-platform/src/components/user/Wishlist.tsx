@@ -42,8 +42,8 @@ export default function Wishlist() {
       {favoriteItems.length === 0 ? (
         <div className="bg-white rounded-xl border-2 border-dashed border-gray-300 p-12 text-center">
           <p className="text-3xl mb-4">🤍</p>
-          <h3 className="text-2xl font-bold text-gray-900 mb-2">No favorites yet</h3>
-          <p className="text-gray-600 mb-6">Start exploring and add properties to your wishlist!</p>
+          <h3 className="text-2xl font-bold text-gray-900 mb-2">No favorites yet—start exploring!</h3>
+          <p className="text-gray-600 mb-6">Start exploring… your future favorites are waiting!</p>
           <Button variant="primary">
             Explore Properties
           </Button>
@@ -79,7 +79,7 @@ export default function Wishlist() {
 
                 {/* Content */}
                 <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 text-lg line-clamp-2 group-hover:text-rose-500 transition-colors">
+                  <h3 className="font-semibold text-gray-900 text-lg line-clamp-2 group-hover:text-green-500 transition-colors">
                     {item.title}
                   </h3>
                   <p className="text-sm text-gray-600 mt-1">{item.location}</p>

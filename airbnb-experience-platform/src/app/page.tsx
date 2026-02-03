@@ -9,10 +9,10 @@ export default function Home() {
       <section className="bg-gradient-to-r from-rose-50 to-orange-50 border-b border-gray-200 py-12">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-4">
-            Discover Extraordinary Experiences
+            Explore Unique Experiences
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl">
-            Explore unique stays, activities, and adventures around the world
+            Explore stays, experiences, and adventures around the world
           </p>
         </div>
       </section>

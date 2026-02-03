@@ -1,11 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #f5f6f7;
   --foreground: #171717;
   --airbnb-primary: #ff385c;
   --airbnb-secondary: #f5f5f5;
   --airbnb-accent: #ffa400;
+  --button-bg: #d1f7dc;
+  --button-foreground: #064e3b;
+  --button-hover: #b9f0c9;
 }
 
 @theme inline {
@@ -32,8 +35,23 @@ body {
 }
 
 /* Airbnb Custom Styles */
-button, a {
+a {
   transition: all 0.3s ease;
+}
+
+button {
+  transition: all 0.2s ease;
+  background: var(--button-bg);
+  color: var(--button-foreground);
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--button-hover);
+  filter: brightness(0.98);
 }
 
 /* Smooth scrolling */
@@ -43,16 +61,16 @@ html {
 
 /* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #e6e4e4;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #888;
-  border-radius: 4px;
+  background: #767575;
+  border-radius: 3.5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {

@@ -10,13 +10,13 @@ export default function UserProfile({ name, email }: UserProfileProps) {
   return (
     <div className="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
       {/* Header with avatar background */}
-      <div className="h-32 bg-gradient-to-r from-rose-400 to-orange-400"></div>
+      <div className="h-32 bg-gradient-to-r from-green-300 to-green-400"></div>
 
       {/* Content */}
       <div className="p-6 -mt-16 relative">
         {/* Avatar */}
         <div className="flex justify-center mb-6">
-          <div className="w-24 h-24 rounded-full bg-gradient-to-br from-rose-400 to-orange-400 flex items-center justify-center text-white text-5xl shadow-lg border-4 border-white">
+          <div className="w-24 h-24 rounded-full bg-gradient-to-br from-green-300 to-green-500 flex items-center justify-center text-white text-5xl shadow-lg border-4 border-white">
             👤
           </div>
         </div>
